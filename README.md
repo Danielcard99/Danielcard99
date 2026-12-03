@@ -28,7 +28,7 @@
 
 <p align="center">
   <a href="https://github.com/gymsphere-app"><img src="./assets/projeto-gymsphere.svg" alt="GymSphere: SaaS de gestão de academias com multitenancy, RBAC, auditoria de ações, cobranças, crons e CI/CD." width="49%" /></a>
-  <a href="https://github.com/Danielcard99?tab=repositories"><img src="./assets/projeto-crash.svg" alt="Crash Game Multiplayer: Jogo multiplayer em tempo real com mensageria, autenticação Keycloak, API Gateway Kong e WebSocket." width="49%" /></a>
+  <a href="https://github.com/Danielcard99/crash-game-jungle-gaming"><img src="./assets/projeto-crash.svg" alt="Crash Game Multiplayer: Jogo multiplayer em tempo real com mensageria, autenticação Keycloak, API Gateway Kong e WebSocket." width="49%" /></a>
 </p>
 
 <p align="center">
