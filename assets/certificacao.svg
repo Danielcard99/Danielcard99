@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="230" viewBox="0 0 440 230" role="img" aria-label="Certificação: AWS Certified Cloud Practitioner, 2025" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB547"/><stop offset="1" stop-color="#FF7A00"/></linearGradient>
+    <clipPath id="cc"><rect x="1" y="1" width="438" height="228" rx="18"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="438" height="228" rx="18" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="438" height="5" rx="2" fill="url(#gold)"/>
+  <text x="28" y="44" font-size="14" font-weight="700" fill="#8b949e" letter-spacing="1.2">CERTIFICAÇÃO</text>
+  <g transform="translate(330 60)">
+    <path d="M40 0 L76 20 L76 60 L40 80 L4 60 L4 20 Z" fill="url(#gold)"/>
+    <path d="M40 10 L67 25 L67 55 L40 70 L13 55 L13 25 Z" fill="#161b22"/>
+    <text x="40" y="38" text-anchor="middle" font-size="15" font-weight="800" fill="#FFB547">aws</text>
+    <text x="40" y="53" text-anchor="middle" font-size="8.5" font-weight="700" fill="#e6edf3">CERTIFIED</text>
+  </g>
+  <text x="28" y="92" font-size="25" font-weight="800" fill="#e6edf3">AWS Certified</text>
+  <text x="28" y="122" font-size="25" font-weight="800" fill="#FFB547">Cloud Practitioner</text>
+  <text x="28" y="150" font-size="14" fill="#8b949e">Amazon Web Services · 2025</text>
+  <text x="28" y="196" font-size="13" fill="#8b949e">🎯 Próxima: AWS Developer – Associate</text>
+  <g clip-path="url(#cc)"><rect x="-200" y="0" width="140" height="230" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-200;640" dur="3.5s" begin="1s" repeatCount="indefinite"/></rect></g>
+</svg>
